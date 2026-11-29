@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Large / regenerable data. Originals are kept locally, not in git.
+data/raw/
+data/processed/
+data/chroma/
+data/eval/

@@ -1,0 +1,15 @@
+# Core
+opencv-python>=4.8
+scikit-image>=0.22
+numpy>=1.26
+pydantic>=2.5
+# Semantic search
+chromadb>=0.5
+open_clip_torch>=2.24
+torch>=2.2
+torchvision>=0.17
+easyocr>=1.7
+# UI
+streamlit>=1.35
+# Tests
+pytest>=8.0
